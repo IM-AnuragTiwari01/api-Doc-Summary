@@ -15,6 +15,8 @@ app = FastAPI(title="Document Summarizer Agent")
 origins = [
     "http://localhost:5173",                  # Vite default port
     "http://127.0.0.1:5173",
+    "http://localhost:5174",
+    "http://127.0.0.1:5174",
     "https://ui-doc-summary.vercel.app",      # Your live Vercel frontend
 ]
 
