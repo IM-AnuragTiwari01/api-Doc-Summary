@@ -16,7 +16,7 @@ async def summarize_agent(body: SummarizeRequestSchema, db: Session, user: UserM
     you need to summarize this below document.
     Here is the document context:
     <document>
-    {extracted_text}
+   v
     </document>
     """
     
